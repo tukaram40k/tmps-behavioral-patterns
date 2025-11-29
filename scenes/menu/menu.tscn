@@ -50,7 +50,7 @@ layout_mode = 2
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 84
 theme_override_styles/normal = SubResource("StyleBoxFlat_yqeox")
-text = "pattern 1"
+text = "Iterator"
 
 [node name="pattern 2" type="Button" parent="VBoxContainer"]
 layout_mode = 2
@@ -65,6 +65,13 @@ size_flags_vertical = 3
 theme_override_font_sizes/font_size = 84
 theme_override_styles/normal = SubResource("StyleBoxFlat_yqeox")
 text = "pattern 3"
+
+[node name="quit" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 84
+theme_override_styles/normal = SubResource("StyleBoxFlat_yqeox")
+text = "Quit"
 
 [node name="Label" type="Label" parent="."]
 layout_mode = 1
@@ -83,3 +90,4 @@ text = "Behavioral Patterns"
 [connection signal="pressed" from="VBoxContainer/pattern 1" to="." method="_on_pattern_1_pressed"]
 [connection signal="pressed" from="VBoxContainer/pattern 2" to="." method="_on_pattern_2_pressed"]
 [connection signal="pressed" from="VBoxContainer/pattern 3" to="." method="_on_pattern_3_pressed"]
+[connection signal="pressed" from="VBoxContainer/quit" to="." method="_on_quit"]
