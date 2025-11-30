@@ -4,7 +4,7 @@
 [ext_resource type="FontFile" uid="uid://dwjwk2sdpabq0" path="res://fonts/BoldPixels.ttf" id="2_4eyhe"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4eyhe"]
-bg_color = Color(0.6497, 0.7458199, 0.89, 1)
+bg_color = Color(0.09411765, 0.12941177, 0.36862746, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sh8id"]
 bg_color = Color(0.22031996, 0.1904, 0.34, 1)

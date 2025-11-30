@@ -4,7 +4,7 @@
 [ext_resource type="FontFile" uid="uid://dwjwk2sdpabq0" path="res://fonts/BoldPixels.ttf" id="2_mcvr8"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vjb58"]
-bg_color = Color(0.6497, 0.7458199, 0.89, 1)
+bg_color = Color(0.09411765, 0.12941177, 0.36862746, 1)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mcvr8"]
 
@@ -50,8 +50,8 @@ theme_override_constants/separation = 20
 [node name="pattern 1" type="Button" parent="VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0.30749997, 0.287, 0.41, 1)
+theme_override_colors/font_color = Color(0.9019608, 0.73333335, 0.9411765, 1)
+theme_override_colors/font_hover_color = Color(0.7137255, 0.5019608, 0.7607843, 1)
 theme_override_fonts/font = ExtResource("2_mcvr8")
 theme_override_font_sizes/font_size = 86
 theme_override_styles/normal = SubResource("StyleBoxEmpty_mcvr8")
@@ -63,21 +63,21 @@ text = "Iterator"
 [node name="pattern 2" type="Button" parent="VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0.30749997, 0.287, 0.41, 1)
+theme_override_colors/font_color = Color(0.9019608, 0.73333335, 0.9411765, 1)
+theme_override_colors/font_hover_color = Color(0.7137255, 0.5019608, 0.7607843, 1)
 theme_override_fonts/font = ExtResource("2_mcvr8")
 theme_override_font_sizes/font_size = 86
 theme_override_styles/normal = SubResource("StyleBoxEmpty_mcvr8")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_e0arn")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_037ec")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_y1o0p")
-text = "pattern 2"
+text = "Observer"
 
 [node name="pattern 3" type="Button" parent="VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0.30749997, 0.287, 0.41, 1)
+theme_override_colors/font_color = Color(0.9019608, 0.73333335, 0.9411765, 1)
+theme_override_colors/font_hover_color = Color(0.7137255, 0.5019608, 0.7607843, 1)
 theme_override_fonts/font = ExtResource("2_mcvr8")
 theme_override_font_sizes/font_size = 86
 theme_override_styles/normal = SubResource("StyleBoxEmpty_mcvr8")
@@ -89,8 +89,8 @@ text = "pattern 3"
 [node name="quit" type="Button" parent="VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0.30749997, 0.287, 0.41, 1)
+theme_override_colors/font_color = Color(0.9019608, 0.73333335, 0.9411765, 1)
+theme_override_colors/font_hover_color = Color(0.7137255, 0.5019608, 0.7607843, 1)
 theme_override_fonts/font = ExtResource("2_mcvr8")
 theme_override_font_sizes/font_size = 86
 theme_override_styles/normal = SubResource("StyleBoxEmpty_mcvr8")
@@ -109,7 +109,7 @@ offset_top = 388.0
 offset_right = 572.0
 offset_bottom = 553.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(0.47425246, 0.2426869, 0.553585, 1)
+theme_override_colors/font_color = Color(0.9020867, 0.73319995, 0.94, 1)
 theme_override_fonts/font = ExtResource("2_mcvr8")
 theme_override_font_sizes/font_size = 120
 text = "Behavioral Patterns"

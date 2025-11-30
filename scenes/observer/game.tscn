@@ -1,0 +1,86 @@
+[gd_scene load_steps=6 format=3 uid="uid://cf83gb4kp0sgk"]
+
+[ext_resource type="Script" uid="uid://cpva1cwsto0lm" path="res://scenes/observer/game.gd" id="1_0noq2"]
+[ext_resource type="PackedScene" uid="uid://f17g21srx32h" path="res://scenes/observer/cell.tscn" id="2_whk1v"]
+[ext_resource type="Script" uid="uid://cw6x1g4xvtk8w" path="res://scenes/observer/lib/observer.gd" id="3_whk1v"]
+[ext_resource type="FontFile" uid="uid://dwjwk2sdpabq0" path="res://fonts/BoldPixels.ttf" id="4_p0wrf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p0wrf"]
+bg_color = Color(0.142, 0.1652, 0.2, 0.5568628)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 4
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_0noq2")
+cell_scene = ExtResource("2_whk1v")
+
+[node name="bg" type="ColorRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(73.63735, 45.546524)
+color = Color(0.09411765, 0.12941177, 0.36862746, 1)
+
+[node name="Observer" type="CanvasLayer" parent="."]
+script = ExtResource("3_whk1v")
+
+[node name="Panel" type="Panel" parent="Observer"]
+offset_left = 15.999998
+offset_top = 10.0
+offset_right = 56.0
+offset_bottom = 50.0
+scale = Vector2(17.565647, 6.3257465)
+theme_override_styles/panel = SubResource("StyleBoxFlat_p0wrf")
+
+[node name="VBox" type="VBoxContainer" parent="Observer"]
+offset_left = 47.0
+offset_top = 31.0
+offset_right = 558.0
+offset_bottom = 310.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Observer/VBox"]
+layout_mode = 2
+
+[node name="Cycle" type="Label" parent="Observer/VBox/HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_p0wrf")
+theme_override_font_sizes/font_size = 68
+text = "Current cycle: "
+
+[node name="CycleLabel" type="Label" parent="Observer/VBox/HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_p0wrf")
+theme_override_font_sizes/font_size = 68
+text = "0"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Observer/VBox"]
+layout_mode = 2
+
+[node name="Living" type="Label" parent="Observer/VBox/HBoxContainer2"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_p0wrf")
+theme_override_font_sizes/font_size = 68
+text = "Living cells: "
+
+[node name="LivingLabel" type="Label" parent="Observer/VBox/HBoxContainer2"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_p0wrf")
+theme_override_font_sizes/font_size = 68
+text = "0"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Observer/VBox"]
+layout_mode = 2
+
+[node name="Created" type="Label" parent="Observer/VBox/HBoxContainer3"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_p0wrf")
+theme_override_font_sizes/font_size = 68
+text = "Created cells: "
+
+[node name="CreatedLabel" type="Label" parent="Observer/VBox/HBoxContainer3"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_p0wrf")
+theme_override_font_sizes/font_size = 68
+text = "0"
