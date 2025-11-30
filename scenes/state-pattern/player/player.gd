@@ -3,43 +3,34 @@ extends CharacterBody2D
 var speed = 65
 var player_state
 
+var idle_anim
+var run_anim
+var atk_anim
+
 func _ready():
-	pass
+	idle_anim = Idle.new()
+	run_anim = Running.new()
+	atk_anim = Attacking.new()
 
-func _physics_process(delta):
+func _physics_process(_delta):
 	var direction = Input.get_vector("run_left", "run_right", "run_up", "run_down")
+	var atk = Input.is_action_pressed("attack")
 
-	if direction.x == 0 and direction.y == 0:
+	if atk:
+		player_state = "attacking"
+	elif direction == Vector2.ZERO:
 		player_state = "idle"
-	elif direction.x != 0 or direction.y != 0:
+	else:
 		player_state = "running"
+		velocity = direction * speed
+		move_and_slide()
 
-	velocity = direction * speed
-	move_and_slide()
-
-	play_run_animation(direction)
-
-func play_run_animation(dir):
-	if player_state == "idle":
-		$AnimatedSprite2D.play("idle")
-	if player_state == "running":
-		if dir.y == -1:
-			$AnimatedSprite2D.play("run-w")
-		if dir.x == 1:
-			$AnimatedSprite2D.play("run-d")
-		if dir.y == 1:
-			$AnimatedSprite2D.play("run-s")
-		if dir.x == -1:
-			$AnimatedSprite2D.play("run-a")
-		
-		if dir.x > 0.5 and dir.y < -0.5:
-			$AnimatedSprite2D.play("run-d")
-		if dir.x > 0.5 and dir.y > 0.5:
-			$AnimatedSprite2D.play("run-d")
-		if dir.x < -0.5 and dir.y > 0.5:
-			$AnimatedSprite2D.play("run-a")
-		if dir.x < -0.5 and dir.y < -0.5:
-			$AnimatedSprite2D.play("run-a")
+	if player_state == "attacking":
+		atk_anim.play($AnimatedSprite2D)
+	elif player_state == "running":
+		run_anim.play($AnimatedSprite2D, direction)
+	else:
+		idle_anim.play($AnimatedSprite2D)
 
 func player():
 	pass
