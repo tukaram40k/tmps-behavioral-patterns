@@ -1,6 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://dch0ibyl032os"]
+[gd_scene load_steps=6 format=3 uid="uid://dch0ibyl032os"]
 
 [ext_resource type="Script" uid="uid://c1djxvpfr8gnn" path="res://scenes/iterator/iterator.gd" id="1_kaiot"]
+[ext_resource type="FontFile" uid="uid://dwjwk2sdpabq0" path="res://fonts/BoldPixels.ttf" id="2_4eyhe"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4eyhe"]
 bg_color = Color(0.6497, 0.7458199, 0.89, 1)
@@ -44,6 +45,7 @@ offset_top = 52.0
 offset_right = 376.0
 offset_bottom = 239.0
 size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_4eyhe")
 theme_override_font_sizes/font_size = 84
 theme_override_styles/normal = SubResource("StyleBoxFlat_sh8id")
 text = "Back"
@@ -73,6 +75,7 @@ theme_override_constants/separation = 30
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_4eyhe")
 theme_override_font_sizes/font_size = 84
 theme_override_styles/normal = SubResource("StyleBoxFlat_sh8id")
 text = "<"
@@ -81,6 +84,7 @@ text = "<"
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.9287771, 0.85445863, 0.9566073, 1)
+theme_override_fonts/font = ExtResource("2_4eyhe")
 theme_override_font_sizes/font_size = 120
 text = "0"
 horizontal_alignment = 1
@@ -89,6 +93,7 @@ horizontal_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_4eyhe")
 theme_override_font_sizes/font_size = 84
 theme_override_styles/normal = SubResource("StyleBoxFlat_sh8id")
 text = ">"
