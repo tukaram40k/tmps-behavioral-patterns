@@ -82,7 +82,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.9287771, 0.85445863, 0.9566073, 1)
 theme_override_font_sizes/font_size = 120
-text = "Num"
+text = "0"
 horizontal_alignment = 1
 
 [node name="NextButton" type="Button" parent="MarginContainer/HBoxContainer"]
