@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://byfaq4ybmcm65"]
+
+[ext_resource type="Script" uid="uid://bfgr0vx33163k" path="res://scenes/state-pattern/player/player.gd" id="1_hlgkw"]
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_hlgkw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
