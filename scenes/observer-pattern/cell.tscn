@@ -1,7 +1,7 @@
 [gd_scene load_steps=2 format=3 uid="uid://f17g21srx32h"]
 
-[ext_resource type="Texture2D" uid="uid://b6cg7m4knw0b" path="res://icon.svg" id="1_kv03j"]
+[ext_resource type="Texture2D" uid="uid://dk7rs3bk25umw" path="res://assets/Cell.png" id="1_hbq0j"]
 
 [node name="Cell" type="Sprite2D"]
-scale = Vector2(0.4, 0.4)
-texture = ExtResource("1_kv03j")
+scale = Vector2(3, 3)
+texture = ExtResource("1_hbq0j")

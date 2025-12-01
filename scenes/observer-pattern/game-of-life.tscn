@@ -45,12 +45,14 @@ layout_mode = 2
 
 [node name="Cycle" type="Label" parent="Observer/VBox/HBoxContainer"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.9276666, 0.38, 1, 1)
 theme_override_fonts/font = ExtResource("4_ofh6a")
 theme_override_font_sizes/font_size = 68
 text = "Current cycle: "
 
 [node name="CycleLabel" type="Label" parent="Observer/VBox/HBoxContainer"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.9276666, 0.38, 1, 1)
 theme_override_fonts/font = ExtResource("4_ofh6a")
 theme_override_font_sizes/font_size = 68
 text = "0"
@@ -60,12 +62,14 @@ layout_mode = 2
 
 [node name="Living" type="Label" parent="Observer/VBox/HBoxContainer2"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.9276666, 0.38, 1, 1)
 theme_override_fonts/font = ExtResource("4_ofh6a")
 theme_override_font_sizes/font_size = 68
 text = "Living cells: "
 
 [node name="LivingLabel" type="Label" parent="Observer/VBox/HBoxContainer2"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.9276666, 0.38, 1, 1)
 theme_override_fonts/font = ExtResource("4_ofh6a")
 theme_override_font_sizes/font_size = 68
 text = "0"
@@ -75,12 +79,14 @@ layout_mode = 2
 
 [node name="Created" type="Label" parent="Observer/VBox/HBoxContainer3"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.9276666, 0.38, 1, 1)
 theme_override_fonts/font = ExtResource("4_ofh6a")
 theme_override_font_sizes/font_size = 68
 text = "Created cells: "
 
 [node name="CreatedLabel" type="Label" parent="Observer/VBox/HBoxContainer3"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.9276666, 0.38, 1, 1)
 theme_override_fonts/font = ExtResource("4_ofh6a")
 theme_override_font_sizes/font_size = 68
 text = "0"

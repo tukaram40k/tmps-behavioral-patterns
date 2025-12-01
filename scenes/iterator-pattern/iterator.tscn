@@ -1,24 +1,123 @@
-[gd_scene load_steps=6 format=3 uid="uid://dch0ibyl032os"]
+[gd_scene load_steps=8 format=4 uid="uid://dch0ibyl032os"]
 
 [ext_resource type="Script" uid="uid://c1djxvpfr8gnn" path="res://scenes/iterator-pattern/iterator.gd" id="1_kaiot"]
-[ext_resource type="FontFile" uid="uid://dwjwk2sdpabq0" path="res://fonts/BoldPixels.ttf" id="2_4eyhe"]
+[ext_resource type="Texture2D" uid="uid://bvyemip346s2q" path="res://assets/CosmicLilac_Tiles.png" id="2_qgl83"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4eyhe"]
-bg_color = Color(0.09411765, 0.12941177, 0.36862746, 1)
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dlohe"]
+texture = ExtResource("2_qgl83")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sh8id"]
-bg_color = Color(0.22031996, 0.1904, 0.34, 1)
-corner_radius_top_left = 32
-corner_radius_top_right = 32
-corner_radius_bottom_right = 32
-corner_radius_bottom_left = 32
+[sub_resource type="TileSet" id="TileSet_d8hwc"]
+sources/0 = SubResource("TileSetAtlasSource_dlohe")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kaiot"]
-bg_color = Color(0.31072998, 0.30819997, 0.46, 1)
-corner_radius_top_left = 24
-corner_radius_top_right = 24
-corner_radius_bottom_right = 24
-corner_radius_bottom_left = 24
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hrnmm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qgl83"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mx5q0"]
 
 [node name="Iterator" type="Control"]
 layout_mode = 3
@@ -29,75 +128,65 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_kaiot")
 
-[node name="Panel" type="Panel" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_4eyhe")
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD7//3/AAAAAAAAAAD7//7/AAAAAAEAAAD7////AAAAAAEAAAD7/wAAAAAAAAIAAAD8//3/AAABAAAAAAD8//7/AAALAAIAAAD8////AAABAAEAAAD8/wAAAAADAAQAAAD9//3/AAACAAAAAAD9//7/AAACAAEAAAD9////AAACAAIAAAD9/wAAAAAEAAIAAAD+//3/AAABAAAAAAD+//7/AAABAAEAAAD+////AAAKAAUAAAD+/wAAAAAFAAIAAAD///3/AAACAAAAAAD///7/AAACAAEAAAAAAP3/AAABAAAAAAAAAP7/AAAMAAMAAAABAP3/AAACAAAAAAABAP7/AAAHAAAAAAACAP3/AAACAAAAAAACAP7/AAACAAEAAAADAP3/AAACAAAAAAADAP7/AAACAAEAAAACAP//AAACAAIAAAADAP//AAACAAIAAAAEAP3/AAADAAAAAAAEAP7/AAADAAEAAAAEAP//AAADAAIAAAADAAAAAAACAAEAAAADAAEAAAACAAIAAAAEAAAAAAADAAEAAAAEAAEAAAADAAIAAAD7/wEAAAAAAAIAAAD7/wIAAAAAAAMAAAD8/wEAAAAGAAIAAAD8/wIAAAABAAMAAAADAAIAAAACAAMAAAAEAAIAAAADAAMAAAD9/wEAAAABAAIAAAD9/wIAAAABAAMAAAD+/wEAAAACAAIAAAD+/wIAAAACAAMAAAD//wEAAAABAAIAAAD//wIAAAABAAMAAAAAAAEAAAACAAIAAAAAAAIAAAACAAMAAAABAAEAAAABAAIAAAABAAIAAAABAAMAAAACAAEAAAACAAIAAAACAAIAAAACAAMAAAD//wAAAAAGAAIAAAAAAAAAAAAHAAIAAAABAAAAAAAIAAIAAAACAAAAAAAJAAIAAAD/////AAAKAAUAAAAAAP//AAAKAAUAAAABAP//AAAKAAUAAAAFAAAAAAAKAAcAAAD6/wIAAAAKAAcAAAD6/wEAAAAKAAcAAAD6/wAAAAAKAAcAAAD6////AAAKAAcAAAD6//7/AAAKAAcAAAD6//3/AAAKAAcAAAD6//z/AAAKAAcAAAD7//z/AAAKAAcAAAD8//z/AAAKAAcAAAD9//z/AAAKAAcAAAD+//z/AAAKAAcAAAD///z/AAAKAAcAAAAAAPz/AAAKAAcAAAABAPz/AAAKAAcAAAACAPz/AAAKAAcAAAADAPz/AAAKAAcAAAAEAPz/AAAKAAcAAAAFAPz/AAAKAAcAAAAFAP3/AAAKAAcAAAAFAP7/AAAKAAcAAAAFAP//AAAKAAcAAAAFAAEAAAAKAAcAAAAFAAIAAAAKAAcAAAAFAAMAAAAKAAcAAAAEAAMAAAAKAAcAAAADAAMAAAAKAAcAAAACAAMAAAAKAAcAAAABAAMAAAAKAAcAAAAAAAMAAAAKAAcAAAD//wMAAAAKAAcAAAD+/wMAAAAKAAcAAAD9/wMAAAAKAAcAAAD8/wMAAAAKAAcAAAD7/wMAAAAKAAcAAAD6/wMAAAAKAAcAAAD5//v/AAAKAAcAAAD5//z/AAAKAAcAAAD5//3/AAAKAAcAAAD5//7/AAAKAAcAAAD5////AAAKAAcAAAD5/wAAAAAKAAcAAAD5/wEAAAAKAAcAAAD5/wIAAAAKAAcAAAD5/wMAAAAKAAcAAAD5/wQAAAAKAAcAAAD6/wQAAAAKAAcAAAD7/wQAAAAKAAcAAAD8/wQAAAAKAAcAAAD9/wQAAAAKAAcAAAD+/wQAAAAKAAcAAAD//wQAAAAKAAcAAAAAAAQAAAAKAAcAAAABAAQAAAAKAAcAAAACAAQAAAAKAAcAAAADAAQAAAAKAAcAAAAEAAQAAAAKAAcAAAAFAAQAAAAKAAcAAAAGAAQAAAAKAAcAAAAGAAMAAAAKAAcAAAAGAAIAAAAKAAcAAAAGAAEAAAAKAAcAAAAGAAAAAAAKAAcAAAAGAPz/AAAKAAcAAAAGAPv/AAAKAAcAAAAGAP3/AAAKAAcAAAAGAP7/AAAKAAcAAAAGAP//AAAKAAcAAAAFAPv/AAAKAAcAAAAEAPv/AAAKAAcAAAADAPv/AAAKAAcAAAACAPv/AAAKAAcAAAABAPv/AAAKAAcAAAAAAPv/AAAKAAcAAAD///v/AAAKAAcAAAD+//v/AAAKAAcAAAD9//v/AAAKAAcAAAD8//v/AAAKAAcAAAD7//v/AAAKAAcAAAD6//v/AAAKAAcAAAD2//r/AAAKAAcAAAD2//v/AAAKAAcAAAD2//z/AAAKAAcAAAD2//3/AAAKAAcAAAD2//7/AAAKAAcAAAD2////AAAKAAcAAAD2/wAAAAAKAAcAAAD2/wEAAAAKAAcAAAD2/wIAAAAKAAcAAAD2/wMAAAAKAAcAAAD2/wQAAAAKAAcAAAD2/wUAAAAKAAcAAAD3//r/AAAKAAcAAAD3//v/AAAKAAcAAAD3//z/AAAKAAcAAAD3//3/AAAKAAcAAAD3//7/AAAKAAcAAAD3////AAAKAAcAAAD3/wAAAAAKAAcAAAD3/wEAAAAKAAcAAAD3/wIAAAAKAAcAAAD3/wMAAAAKAAcAAAD3/wQAAAAKAAcAAAD3/wUAAAAKAAcAAAD4//r/AAAKAAcAAAD4//v/AAAKAAcAAAD4//z/AAAKAAcAAAD4//3/AAAKAAcAAAD4//7/AAAKAAcAAAD4////AAAKAAcAAAD4/wAAAAAKAAcAAAD4/wEAAAAKAAcAAAD4/wIAAAAKAAcAAAD4/wMAAAAKAAcAAAD4/wQAAAAKAAcAAAD4/wUAAAAKAAcAAAAGAPr/AAAKAAcAAAAGAAUAAAAKAAcAAAAHAPr/AAAKAAcAAAAHAPv/AAAKAAcAAAAHAPz/AAAKAAcAAAAHAP3/AAAKAAcAAAAHAP7/AAAKAAcAAAAHAP//AAAKAAcAAAAHAAAAAAAKAAcAAAAHAAEAAAAKAAcAAAAHAAIAAAAKAAcAAAAHAAMAAAAKAAcAAAAHAAQAAAAKAAcAAAAHAAUAAAAKAAcAAAAIAPr/AAAKAAcAAAAIAPv/AAAKAAcAAAAIAPz/AAAKAAcAAAAIAP3/AAAKAAcAAAAIAP7/AAAKAAcAAAAIAP//AAAKAAcAAAAIAAAAAAAKAAcAAAAIAAEAAAAKAAcAAAAIAAIAAAAKAAcAAAAIAAMAAAAKAAcAAAAIAAQAAAAKAAcAAAAIAAUAAAAKAAcAAAD5/wUAAAAKAAcAAAD6/wUAAAAKAAcAAAD7/wUAAAAKAAcAAAD8/wUAAAAKAAcAAAD9/wUAAAAKAAcAAAD+/wUAAAAKAAcAAAD//wUAAAAKAAcAAAAAAAUAAAAKAAcAAAABAAUAAAAKAAcAAAACAAUAAAAKAAcAAAADAAUAAAAKAAcAAAAEAAUAAAAKAAcAAAAFAAUAAAAKAAcAAAD5//r/AAAKAAcAAAD6//r/AAAKAAcAAAD7//r/AAAKAAcAAAD8//r/AAAKAAcAAAD9//r/AAAKAAcAAAD+//r/AAAKAAcAAAD///r/AAAKAAcAAAAAAPr/AAAKAAcAAAABAPr/AAAKAAcAAAACAPr/AAAKAAcAAAADAPr/AAAKAAcAAAAEAPr/AAAKAAcAAAAFAPr/AAAKAAcAAAAJAPr/AAAKAAcAAAAJAPv/AAAKAAcAAAAJAPz/AAAKAAcAAAAJAP3/AAAKAAcAAAAJAP7/AAAKAAcAAAAJAP//AAAKAAcAAAAJAAAAAAAKAAcAAAAJAAEAAAAKAAcAAAAJAAIAAAAKAAcAAAAJAAMAAAAKAAcAAAAJAAQAAAAKAAcAAAAJAAUAAAAKAAcAAAA=")
+tile_set = SubResource("TileSet_d8hwc")
 
-[node name="BackButton" type="Button" parent="."]
+[node name="TileMapLayer2" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD+/wAAAAAIAAQAAAD//wAAAAAJAAQAAAAAAAAAAAAJAAQAAAABAAAAAAAKAAQAAAD+////AAAFAAcAAAD/////AAAFAAcAAAAAAP//AAAFAAcAAAABAP//AAAFAAcAAAD6/wEAAAAAAAYAAAABAPz/AAAAAAYAAAAFAAIAAAAJAAUAAAD7//z/AAABAAUAAAA=")
+tile_set = SubResource("TileSet_d8hwc")
+
+[node name="NextButton" type="Button" parent="."]
 layout_mode = 0
-offset_left = 74.0
-offset_top = 52.0
-offset_right = 376.0
-offset_bottom = 239.0
-size_flags_vertical = 3
-theme_override_fonts/font = ExtResource("2_4eyhe")
-theme_override_font_sizes/font_size = 84
-theme_override_styles/normal = SubResource("StyleBoxFlat_sh8id")
-text = "Back"
-
-[node name="MarginContainer" type="MarginContainer" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 819.99994
-offset_top = 573.99994
-offset_right = -654.0
-offset_bottom = -543.00024
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.8931301, 0.88312584)
-
-[node name="Panel" type="Panel" parent="MarginContainer"]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_kaiot")
-
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
-layout_mode = 2
-theme_override_constants/separation = 30
-
-[node name="PrevButton" type="Button" parent="MarginContainer/HBoxContainer"]
-layout_mode = 2
+offset_left = 16.0
+offset_top = -16.0
+offset_right = 34.0
+offset_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_fonts/font = ExtResource("2_4eyhe")
-theme_override_font_sizes/font_size = 84
-theme_override_styles/normal = SubResource("StyleBoxFlat_sh8id")
-text = "<"
-
-[node name="DisplayLabel" type="Label" parent="MarginContainer/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-theme_override_colors/font_color = Color(0.9287771, 0.85445863, 0.9566073, 1)
-theme_override_fonts/font = ExtResource("2_4eyhe")
-theme_override_font_sizes/font_size = 120
-text = "0"
-horizontal_alignment = 1
-
-[node name="NextButton" type="Button" parent="MarginContainer/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_fonts/font = ExtResource("2_4eyhe")
-theme_override_font_sizes/font_size = 84
-theme_override_styles/normal = SubResource("StyleBoxFlat_sh8id")
+focus_mode = 0
+theme_override_colors/font_color = Color(0.45882353, 0.10980392, 0.6, 1)
+theme_override_colors/font_pressed_color = Color(0.32941177, 0.078431375, 0.43137255, 1)
+theme_override_colors/font_hover_color = Color(0.32941177, 0.078431375, 0.43137255, 1)
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hrnmm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qgl83")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_mx5q0")
+action_mode = 0
 text = ">"
 
-[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
-[connection signal="pressed" from="MarginContainer/HBoxContainer/PrevButton" to="." method="_on_prev_item"]
-[connection signal="pressed" from="MarginContainer/HBoxContainer/NextButton" to="." method="_on_next_item"]
+[node name="PrevButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = -38.0
+offset_top = -19.0
+offset_right = -12.0
+offset_bottom = 4.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(0.45882353, 0.10980392, 0.6, 1)
+theme_override_colors/font_pressed_color = Color(0.32941177, 0.078431375, 0.43137255, 1)
+theme_override_colors/font_hover_color = Color(0.32941177, 0.078431375, 0.43137255, 1)
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hrnmm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_qgl83")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_mx5q0")
+action_mode = 0
+text = "<"
+
+[node name="DisplayLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = -14.0
+offset_top = -15.0
+offset_right = 14.0
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.6384001, 0.10799999, 0.72, 1)
+theme_override_font_sizes/font_size = 10
+text = "100"
+horizontal_alignment = 1
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(11, 11)
+
+[connection signal="pressed" from="NextButton" to="." method="_on_next_item"]
+[connection signal="pressed" from="PrevButton" to="." method="_on_prev_item"]

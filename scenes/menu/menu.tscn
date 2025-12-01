@@ -84,7 +84,7 @@ theme_override_styles/normal = SubResource("StyleBoxEmpty_mcvr8")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_e0arn")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_037ec")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_y1o0p")
-text = "pattern 3"
+text = "State"
 
 [node name="quit" type="Button" parent="VBoxContainer"]
 layout_mode = 2
