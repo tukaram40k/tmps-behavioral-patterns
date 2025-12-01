@@ -14,7 +14,7 @@ To implement in a project 3 behavioral design patterns.
 
 ### Used Behavioral Patterns
 
-- Iterator - provides a way to access the elements of an aggregate objectsequentially without exposing its underlying representation.
+- Iterator - provides a way to access the elements of an aggregate object sequentially without exposing its underlying representation.
 
 - Observer - defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically.
 
@@ -86,7 +86,7 @@ The iterator allows to go through numbers using provided buttons:
 
 #### Observer
 
-I used the observer pattern to create a score keeping overla in a game of life. Whenever a cycle passes, it notifies every observer:
+I used the observer pattern to create a score keeping overlay in a game of life. Whenever a cycle passes, it notifies every observer:
 
 ```gd
 class_name EventPublisher
@@ -148,22 +148,20 @@ Each state follows the same interface, so `Player` class can switch the active s
 func _ready():
 	idle_anim = Idle.new()
 	run_anim = Running.new()
+	atk_anim = Attacking.new()
 
-func _physics_process(delta):
+func _physics_process(_delta):
 	var direction = Input.get_vector("run_left", "run_right", "run_up", "run_down")
+	var atk = Input.is_action_pressed("attack")
 
-	if direction == Vector2.ZERO:
+	if atk:
+		player_state = "attacking"
+	elif direction == Vector2.ZERO:
 		player_state = "idle"
 	else:
 		player_state = "running"
-
-	velocity = direction * speed
-	move_and_slide()
-
-	if player_state == "idle":
-		idle_anim.play($AnimatedSprite2D)
-	else:
-		run_anim.play($AnimatedSprite2D, direction)
+		velocity = direction * speed
+		move_and_slide()
 ```
 
 This allows the `Player` class to only consern itself with switching between states, and the state specific actions will be performed by their own classes.
