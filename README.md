@@ -10,39 +10,25 @@
 
 ### Objectives:
 
-* Study and understand the Behavioral Design Patterns;
-* Implement in a project 3 behavioral design patterns
+To implement in a project 3 behavioral design patterns.
 
+### Used Behavioral Patterns
 
-### Added Behavioral Patterns
+- Iterator - provides a way to access the elements of an aggregate objectsequentially without exposing its underlying representation.
 
-I implemented **Iterator**, **Observer**, and **State** patterns as part of a game made with Godot.
+- Observer - defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically.
 
----
+- State - allows an object to alter its behavior when its internal state changes. The object will appear to change its class.
 
-## Iterator
+### Implementation
 
-```gd
-extends Control
+I implemented **Iterator**, **Observer**, and **State** patterns as levels in a simple game made with Godot.
 
-var list = List.new()
-var list_iterator = list.create_iterator()
+#### Iterator
 
-@onready var display = $MarginContainer/HBoxContainer/DisplayLabel
+I used iterator pattern to create a device that cycles through a list of items. It doesn't expose the list object to the client, but allows to iterate through it instead.
 
-func _ready() -> void:
-	_on_next_item()
-
-func _on_next_item() -> void:
-	display.text = str(list_iterator.next())
-
-func _on_prev_item() -> void:
-	display.text = str(list_iterator.prev())
-
-func _on_back_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/menu/menu.tscn")
-
-```
+Class `ConcreteIterator` provides methods to access next and previous element in a list:
 
 ```gd
 class_name ConcreteIterator
@@ -68,22 +54,39 @@ func prev():
 
 ```
 
-## Observer
+Client can then use the iterator to access the list in a controled way:
 
 ```gd
-class_name Observer
-extends Node
+extends Control
 
-@onready var cycle_label = $VBox/HBoxContainer/CycleLabel
-@onready var living_label = $VBox/HBoxContainer2/LivingLabel
-@onready var created_label = $VBox/HBoxContainer3/CreatedLabel
+var list = List.new()
+var list_iterator = list.create_iterator()
 
-func on_stats_changed(cycle, living, total_created):
-	cycle_label.text = str(cycle)
-	living_label.text = str(living)
-	created_label.text = str(total_created)
+@onready var display = $MarginContainer/HBoxContainer/DisplayLabel
+
+func _ready() -> void:
+	_on_next_item()
+
+func _on_next_item() -> void:
+	display.text = str(list_iterator.next())
+
+func _on_prev_item() -> void:
+	display.text = str(list_iterator.prev())
+
+func _on_back_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/menu/menu.tscn")
 
 ```
+
+**Results:**
+
+The iterator allows to go through numbers using provided buttons:
+
+![alt text](img/image.png)
+
+#### Observer
+
+I used the observer pattern to create a score keeping overla in a game of life. Whenever a cycle passes, it notifies every observer:
 
 ```gd
 class_name EventPublisher
@@ -103,7 +106,43 @@ func notify_stats(cycle: int, living: int, total_created: int):
 
 ```
 
-## State
+Whenever an update is sent, overlay elements are updated. It makes it so that they don't have to busywait, and are updated only when necessary:
+
+```gd
+class_name Observer
+extends Node
+
+@onready var cycle_label = $VBox/HBoxContainer/CycleLabel
+@onready var living_label = $VBox/HBoxContainer2/LivingLabel
+@onready var created_label = $VBox/HBoxContainer3/CreatedLabel
+
+func on_stats_changed(cycle, living, total_created):
+	cycle_label.text = str(cycle)
+	living_label.text = str(living)
+	created_label.text = str(total_created)
+
+```
+
+**Results:**
+
+The observer overlay shows current cycle, living cells, and total created cells:
+
+![alt text](img/image-1.png)
+
+#### State
+
+I used state pattern to control behavior and animations of a player character. The character has 3 states: idle, running, and attacking. Each state is defined as a separate class:
+
+```gd
+class_name Idle
+extends Node
+
+func play(sprite: AnimatedSprite2D):
+	sprite.play("idle")
+
+```
+
+Each state follows the same interface, so `Player` class can switch the active state at runtime:
 
 ```gd
 func _ready():
@@ -127,14 +166,21 @@ func _physics_process(delta):
 		run_anim.play($AnimatedSprite2D, direction)
 ```
 
-```gd
-class_name Idle
-extends Node
+This allows the `Player` class to only consern itself with switching between states, and the state specific actions will be performed by their own classes.
 
-func play(sprite: AnimatedSprite2D):
-	sprite.play("idle")
+**Results:**
 
-```
+- Character in `Idle` state:
+
+![alt text](img/image-2.png)
+
+- Character in `Running` state:
+
+![alt text](img/image-3.png)
+
+- Character in `Attacking` state:
+
+![alt text](img/image-4.png)
 
 ### Summary
 
